@@ -1,0 +1,10 @@
+
+FROM node:18-alpine
+WORKDIR /app
+COPY frontend/package.json /app/package.json
+RUN npm install
+COPY frontend /app
+RUN npm run build
+# serve using a simple static server
+RUN npm install -g serve
+CMD ["serve","-s","build","-l","3000"]

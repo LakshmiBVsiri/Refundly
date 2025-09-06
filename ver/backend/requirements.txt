@@ -1,0 +1,17 @@
+
+Django>=4.2
+djangorestframework
+Pillow
+transformers
+torch
+tensorflow
+numpy
+scikit-learn
+django-cors-headers
+djangorestframework-simplejwt
+python-dotenv
+django-rest-framework-simplejwt
+django-rest-framework
+django-rest-framework==3.14.0
+django-rest-knox
+django-rest-framework.authtoken
